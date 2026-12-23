@@ -8,7 +8,6 @@
     <title>Wamsley Insurance | Coverage starts with a conversation</title>
     <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -136,7 +135,7 @@
           <p>Have a question or not quite sure where to start? That's okay. Send a note and let's start there.</p>
           <div class="contact-note"><span aria-hidden="true">✳</span><p>No pressure. Just a conversation.</p></div>
         </div>
-        <form class="contact-form" id="contact-form">
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/maejlavd" method="POST">
           <div class="form-heading"><h3>Send a note</h3><span aria-hidden="true">↗</span></div>
           <label for="name">Your name</label>
           <input class="form-control" id="name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required>
@@ -144,8 +143,8 @@
           <input class="form-control" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
           <label for="message">How can I help?</label>
           <textarea class="form-control" id="message" name="message" rows="4" placeholder="Tell me a little about what you're looking for." required></textarea>
-          <button class="btn button button-dark" type="submit">Prepare your message <span aria-hidden="true">↗</span></button>
-          <p class="form-note" id="form-note">This opens an email draft. The recipient address will need to be added before sending.</p>
+          <button class="btn button button-dark" type="submit">Send your message <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Your message will be sent securely through Formspree.</p>
           <p class="form-note">Please don't include sensitive personal information in your message.</p>
         </form>
       </section>

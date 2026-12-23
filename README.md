@@ -8,11 +8,10 @@ cards, buttons, and form controls; no build step or external CDN is required.
 
 ## Contact form setup
 
-The contact form opens a draft in the visitor's email application; it does not
-send or store messages on the website. Before publishing, add the business email
-address to `contactEmail` in `script.js`. Until then, visitors will need to add
-the recipient address themselves. A visitor needs an email application to send
-the message.
+The contact form submits directly to Formspree, which handles delivery and
+displays the submission result. Manage the form's notification email and other
+settings in Formspree. Check the form from the published site and complete any
+Formspree activation steps before relying on it.
 
 To preview the site locally, run `python3 -m http.server` in this directory and
 open `http://localhost:8000`.
