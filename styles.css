@@ -46,7 +46,7 @@ h2 em { color: var(--purple); font-weight: 400; }
 .section-wrap { max-width: 1240px; margin: auto; padding-left: 7%; padding-right: 7%; }
 .about { padding-top: 120px; padding-bottom: 125px; display: grid; grid-template-columns: minmax(220px, .8fr) 1.2fr; align-items: center; gap: 12%; }
 .portrait-frame { width: min(100%, 320px); aspect-ratio: 1; overflow: hidden; border: 1px solid var(--line); border-radius: 50%; background: #e5e7eb; }
-.portrait-placeholder { display: block; width: 100%; height: 100%; }
+.portrait-placeholder { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
 h2 { margin-bottom: 20px; font-size: clamp(40px, 4vw, 58px); line-height: 1.1; letter-spacing: -.025em; }
 .accent { color: var(--purple); }
 .about-copy { max-width: 510px; color: var(--muted); }
