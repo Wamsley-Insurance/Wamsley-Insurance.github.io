@@ -61,11 +61,16 @@
       </div>
 
       <section class="about section-wrap" id="about">
-        <div class="section-heading">
-          <p class="eyebrow"><span></span> A note from me</p>
-          <h2>Nice to meet you<span class="accent">.</span></h2>
+        <div class="portrait-frame" role="img" aria-label="Portrait placeholder. Replace with a photo of the owner.">
+          <svg class="portrait-placeholder" viewBox="0 0 320 320" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="160" cy="160" r="160" fill="#E5E7EB"/>
+            <circle cx="160" cy="125" r="55" fill="#9CA3AF"/>
+            <path d="M54 320C61 245 103 207 160 207C217 207 259 245 266 320H54Z" fill="#1E3A8A"/>
+          </svg>
         </div>
         <div class="about-copy">
+          <p class="eyebrow"><span></span> A note from me</p>
+          <h2>Nice to meet you<span class="accent">.</span></h2>
           <p class="lead">I'm glad you're here.</p>
           <p>I'm building Wamsley Insurance around a simple idea: getting insurance should feel less complicated and a lot more human.</p>
           <p>Whether you're exploring your options or just have a question, I'm here to listen, get to know what matters to you, and help you take the next step with confidence.</p>
@@ -111,23 +116,6 @@
         </div>
       </section>
 
-      <section class="approach" id="approach">
-        <div class="section-wrap">
-          <div class="approach-heading">
-            <div>
-              <p class="eyebrow"><span></span> The Wamsley approach</p>
-              <h2>Let's make it <em>simpler.</em></h2>
-            </div>
-            <p>Good guidance begins with understanding your life, not just a list of policies.</p>
-          </div>
-          <div class="approach-grid">
-            <article><span class="step-number">01 / LISTEN</span><h3>It starts with you.</h3><p>Tell me a little about your life, your questions, and what you want to protect.</p></article>
-            <article><span class="step-number">02 / EXPLORE</span><h3>Get to know your options.</h3><p>We'll talk through your needs and the next steps in plain, understandable language.</p></article>
-            <article><span class="step-number">03 / MOVE FORWARD</span><h3>Feel good about what's next.</h3><p>Make decisions at your own pace, with a clearer picture of the road ahead.</p></article>
-          </div>
-        </div>
-      </section>
-
       <section class="contact section-wrap" id="contact">
         <div class="contact-intro">
           <p class="eyebrow"><span></span> Get in touch</p>
@@ -141,6 +129,8 @@
           <input class="form-control" id="name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required>
           <label for="email">Email address</label>
           <input class="form-control" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <label for="phone">Phone number <span>(optional)</span></label>
+          <input class="form-control" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number">
           <label for="message">How can I help?</label>
           <textarea class="form-control" id="message" name="message" rows="4" placeholder="Tell me a little about what you're looking for." required></textarea>
           <button class="btn button button-dark" type="submit">Send your message <span aria-hidden="true">↗</span></button>
