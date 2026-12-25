@@ -8,6 +8,7 @@
     <title>Wamsley Insurance | Coverage starts with a conversation</title>
     <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
     <link rel="stylesheet" href="styles.css">
+    <script src="contact.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -113,6 +114,7 @@
           <label for="message">How can I help?</label>
           <textarea class="form-control" id="message" name="message" rows="4" placeholder="Tell me a little about what you're looking for." required></textarea>
           <button class="btn button button-dark" type="submit">Send your message <span aria-hidden="true">↗</span></button>
+          <p class="form-error" id="contact-error" role="alert" hidden></p>
           <p class="form-note">Your message will be sent securely through Formspree.</p>
           <p class="form-note">Please don't include sensitive personal information in your message.</p>
         </form>
