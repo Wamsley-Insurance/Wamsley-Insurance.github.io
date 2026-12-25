@@ -37,6 +37,14 @@ h2 em { color: var(--purple); font-weight: 400; }
 .text-link { font-size: 14px; font-weight: 700; text-decoration: none; }
 .text-link span { margin-left: 8px; }
 .hero-art { position: relative; overflow: hidden; min-height: 590px; background: #f3f4f6; }
+.not-found-hero { min-height: calc(100vh - 219px); }
+.not-found-copy { justify-content: center; padding-top: 60px; padding-bottom: 60px; }
+.not-found-code { margin-bottom: 16px; color: var(--purple); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.not-found-copy h1 { font-size: clamp(48px, 5vw, 72px); }
+.not-found-art { display: grid; place-items: center; }
+.not-found-number { position: relative; z-index: 1; color: var(--navy); font: 400 clamp(120px, 20vw, 250px)/1 "DM Serif Display", Georgia, serif; letter-spacing: -.08em; }
+.not-found-art .art-label { z-index: 2; }
+.not-found-page + .site-footer { min-height: 125px; }
 .art-circle { position: absolute; width: min(78%, 480px); aspect-ratio: 1; left: 50%; top: 50%; transform: translate(-50%, -50%); border: 1px solid #9ca3af; border-radius: 50%; }
 .art-sun { position: absolute; width: 90px; height: 90px; top: 15%; right: 21%; border-radius: 50%; background: #ddd6fe; }
 .house-art { position: absolute; width: min(78%, 480px); left: 50%; top: 50%; transform: translate(-50%, -47%); }
@@ -81,6 +89,9 @@ h2 { margin-bottom: 20px; font-size: clamp(40px, 4vw, 58px); line-height: 1.1; l
   .hero { grid-template-columns: 1fr; }
   .hero-copy { padding: 65px 7% 50px; }
   .hero-art { min-height: 430px; }
+  .not-found-hero { min-height: 0; }
+  .not-found-copy { padding-top: 65px; }
+  .not-found-art { min-height: 360px; }
   .about, .contact { grid-template-columns: 1fr; gap: 30px; padding-top: 75px; padding-bottom: 75px; }
   .portrait-frame { width: min(72vw, 280px); justify-self: center; }
   .coverage { padding: 75px 0; }

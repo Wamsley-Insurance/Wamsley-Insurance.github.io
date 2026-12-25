@@ -2,7 +2,8 @@
 Website for Wamsley Insurance
 
 This is a static website that can be published with GitHub Pages. Edit the
-content in `index.html` and the styles in `styles.css` as the business grows.
+content in `index.html`, the custom not-found page in `404.html`, and the styles
+in `styles.css` as the business grows.
 The site uses the locally included Bootstrap 5.3.9 CSS for its responsive grid,
 cards, buttons, and form controls; no build step or external CDN is required.
 The circular owner portrait in the about section is stored at
