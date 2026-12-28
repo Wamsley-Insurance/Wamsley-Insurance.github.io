@@ -152,7 +152,9 @@ h2 { margin-bottom: 20px; font-size: clamp(40px, 4vw, 58px); line-height: 1.1; l
   html { scroll-behavior: auto; }
 }
 
-.brand-logo { display: block; width: 220px; aspect-ratio: 660 / 135; background: #000 url("images/portrait-dark.jpg") no-repeat; background-size: 227% auto; background-position: 11.9% 49.9%; }
+.brand-logo { display: flex; width: 220px; flex-direction: column; gap: 5px; text-align: center; text-transform: uppercase; }
+.brand-logo span:first-child { font: 400 31px/1 Georgia, serif; letter-spacing: .15em; }
+.brand-logo span:last-child { font: 400 10px/1 "DM Sans", sans-serif; letter-spacing: .19em; }
 .hold-button { position: relative; overflow: hidden; user-select: none; -webkit-user-select: none; touch-action: none; }
 .hold-fill { position: absolute; inset: 0; width: 0; background: var(--purple); pointer-events: none; }
 .hold-button.holding .hold-fill { width: 100%; transition: width 1.5s linear; }
