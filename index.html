@@ -111,13 +111,13 @@
             <label for="website">Leave this field empty</label>
             <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
           </div>
-          <label for="name">Your name</label>
+          <label for="name">Your name <span class="required-indicator" aria-hidden="true">*</span></label>
           <input class="form-control" id="name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required>
-          <label for="email">Email address</label>
+          <label for="email">Email address <span class="required-indicator" aria-hidden="true">*</span></label>
           <input class="form-control" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-          <label for="phone">Phone number</label>
+          <label for="phone">Phone number <span class="required-indicator" aria-hidden="true">*</span></label>
           <input class="form-control" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number" required>
-          <label for="message">How can I help?</label>
+          <label for="message">How can I help? <span class="required-indicator" aria-hidden="true">*</span></label>
           <textarea class="form-control" id="message" name="message" rows="4" placeholder="Tell me a little about what you're looking for." required></textarea>
           <button class="btn button button-dark hold-button" id="hold-submit" type="button"><span class="hold-fill" aria-hidden="true"></span><span class="hold-label">Hold to send <span aria-hidden="true">↗</span></span></button>
           <p class="form-note" id="hold-hint">Press and hold the button for about 1.5 seconds to send.</p>

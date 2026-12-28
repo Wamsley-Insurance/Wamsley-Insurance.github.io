@@ -80,6 +80,7 @@ h2 { margin-bottom: 20px; font-size: clamp(40px, 4vw, 58px); line-height: 1.1; l
 .form-heading { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 20px; }
 .form-heading h3 { margin: 0; font-size: 27px; }
 .contact-form label { display: block; margin: 18px 0 7px; font-size: 14px; font-weight: 700; }
+.required-indicator { color: #b42318; }
 .contact-form input, .contact-form textarea { width: 100%; padding: 13px; border: 1px solid #9ca3af; border-radius: 2px; background: white; color: var(--ink); font: inherit; font-size: 15px; }
 .contact-form textarea { resize: vertical; }
 .contact-form input::placeholder, .contact-form textarea::placeholder { color: var(--muted); opacity: 1; }
